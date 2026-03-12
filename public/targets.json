@@ -1,0 +1,29 @@
+{
+    "targets": [
+        "Header1",
+        "Header2",
+        "Header3",
+        "Bloques1",
+        "Bloques2",
+        "Bloques3",
+        "Bloques4",
+        "Left",
+        "Right",
+        "Random",
+        "Layer",
+        "HomePage",
+        "Estilo",
+        "Espectaculos",
+        "Deportes",
+        "Jalisco",
+        "Tamaulipas",
+        "Leon",
+        "Hidalgo",
+        "Puebla",
+        "Laguna",
+        "Foros",
+        "Cdmx",
+        "Edomex",
+        "Monterrey"
+    ]
+}

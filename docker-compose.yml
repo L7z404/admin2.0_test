@@ -1,0 +1,34 @@
+name: admin2
+
+services:
+  admin:
+    container_name: admin2-app
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./src:/app/src
+      - ./public:/app/public
+      - /app/node_modules
+      - /app/.next
+    env_file:
+      - .env.local
+    depends_on:
+      - mysql
+    restart: unless-stopped
+
+  mysql:
+    container_name: admin2-mysql
+    image: mysql:8
+    ports:
+      - "3306:3306"
+    env_file:
+      - .env.local
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+
+volumes:
+  mysql_data:

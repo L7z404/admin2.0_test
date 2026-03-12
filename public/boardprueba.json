@@ -1,0 +1,600 @@
+{
+  "id": "0dd0b630-f405-408d-bc6c-60eab840224a",
+  "title": "Mi Página",
+  "modules": [
+    {
+      "id": "1888d2d2-ccdb-465b-8aac-bddcdf127d88",
+      "type": "Contenedor",
+      "content": "",
+      "children": [
+        {
+          "id": "76ec0faa-0f81-4501-88e6-a3cc861b51b0",
+          "type": "Slider de Logos",
+          "content": "<div style=\"width:100%; overflow-x:auto; background:#f3f4f6; border-radius:8px; padding:8px 0;\"><div style=\"display:flex; gap:8px; padding:0 8px;\"><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2025/06/26/escudo-chelsea.png\" alt=\"Logo 2\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2025/06/26/escudo-es-tunis.png\" alt=\"Logo 3\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2025/06/19/escudo-futbol-pachuca.png\" alt=\"Logo 4\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2024/02/05/escudopro-kansas-city.png\" alt=\"Logo 5\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/11/real-madrid.png\" alt=\"Logo 6\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/11/fc-barcelona.png\" alt=\"Logo 7\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudo-america.png\" alt=\"Logo 8\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2023/10/09/escudo-de-feyenoord.png\" alt=\"Logo 9\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudos-liga-mx-puebla.png\" alt=\"Logo 10\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudos-liga-mx-guadalajara.png\" alt=\"Logo 11\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/23/escudo-jaguares.png\" alt=\"Logo 12\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudos-liga-mx-monterrey.png\" alt=\"Logo 13\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/23/escudo-lobos.png\" alt=\"Logo 14\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a><a href=\"#\" style=\"flex-shrink:0; display:block;\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudo-fc-juarez.png\" alt=\"Logo 15\" style=\"width:48px; height:48px; object-fit:contain; border-radius:4px; background:#fff;\" /></a></div></div>",
+          "properties": {
+            "title": {
+              "type": "text",
+              "label": "Título (opcional)",
+              "value": "",
+              "editable": true
+            },
+            "imageSize": {
+              "type": "text",
+              "label": "Tamaño imagen (px)",
+              "value": "48",
+              "editable": true
+            },
+            "slides": {
+              "type": "slides",
+              "label": "Logos",
+              "value": [
+                {
+                  "id": 2,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2025/06/26/escudo-chelsea.png",
+                  "alt": "Logo 2",
+                  "link": ""
+                },
+                {
+                  "id": 3,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2025/06/26/escudo-es-tunis.png",
+                  "alt": "Logo 3",
+                  "link": ""
+                },
+                {
+                  "id": 4,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2025/06/19/escudo-futbol-pachuca.png",
+                  "alt": "Logo 4",
+                  "link": ""
+                },
+                {
+                  "id": 5,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2024/02/05/escudopro-kansas-city.png",
+                  "alt": "Logo 5",
+                  "link": ""
+                },
+                {
+                  "id": 6,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/11/real-madrid.png",
+                  "alt": "Logo 6",
+                  "link": ""
+                },
+                {
+                  "id": 7,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/11/fc-barcelona.png",
+                  "alt": "Logo 7",
+                  "link": ""
+                },
+                {
+                  "id": 8,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudo-america.png",
+                  "alt": "Logo 8",
+                  "link": ""
+                },
+                {
+                  "id": 9,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2023/10/09/escudo-de-feyenoord.png",
+                  "alt": "Logo 9",
+                  "link": ""
+                },
+                {
+                  "id": 10,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudos-liga-mx-puebla.png",
+                  "alt": "Logo 10",
+                  "link": ""
+                },
+                {
+                  "id": 11,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudos-liga-mx-guadalajara.png",
+                  "alt": "Logo 11",
+                  "link": ""
+                },
+                {
+                  "id": 12,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/23/escudo-jaguares.png",
+                  "alt": "Logo 12",
+                  "link": ""
+                },
+                {
+                  "id": 13,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudos-liga-mx-monterrey.png",
+                  "alt": "Logo 13",
+                  "link": ""
+                },
+                {
+                  "id": 14,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/23/escudo-lobos.png",
+                  "alt": "Logo 14",
+                  "link": ""
+                },
+                {
+                  "id": 15,
+                  "url": "https://stage-cdn-r.milenio.com/uploads/media/2022/11/29/escudo-fc-juarez.png",
+                  "alt": "Logo 15",
+                  "link": ""
+                }
+              ]
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "d31ee74f-11a1-478d-ae94-f7385c4e9b4e",
+          "type": "Tarjeta de Perfil",
+          "content": "<div class=\"relative bg-white rounded-lg shadow-lg overflow-hidden max-w-xs mx-auto\"><div class=\"h-32 bg-cover bg-center\" style=\"background-image: url('https://stage-cdn-r.milenio.com/uploads/media/2025/07/02/bluey-fenomeno-mundial.jpg')\"></div><div class=\"absolute top-20 left-1/2 transform -translate-x-1/2\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png\" alt=\"El mariachi loko\" class=\"w-20 h-20 rounded-full border-4 border-white object-cover\" /></div><div class=\"pt-12 pb-6 px-6 text-center\"><h3 class=\"text-xl font-bold text-gray-800 mb-1\">El mariachi loko</h3><p class=\"text-gray-600 text-sm\">¿Quiere bailar?</p></div></div>",
+          "properties": {
+            "name": {
+              "type": "text",
+              "label": "Nombre",
+              "value": "El mariachi loko",
+              "editable": true
+            },
+            "description": {
+              "type": "textarea",
+              "label": "Descripción",
+              "value": "¿Quiere bailar?",
+              "editable": true
+            },
+            "section": {
+              "type": "text",
+              "label": "Sección",
+              "value": "",
+              "editable": true
+            },
+            "author": {
+              "type": "text",
+              "label": "Autor",
+              "value": "",
+              "editable": true
+            },
+            "sponsor1": {
+              "type": "text",
+              "label": "Sponsor",
+              "value": "",
+              "editable": true
+            },
+            "backgroundImage": {
+              "type": "image",
+              "label": "Imagen de fondo",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/02/bluey-fenomeno-mundial.jpg",
+              "editable": true,
+              "cropWidth": 400,
+              "cropHeight": 200,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/02/bluey-fenomeno-mundial.jpg",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/02/bluey-fenomeno-mundial.jpg",
+              "cropData": null,
+              "cropDataMobile": null
+            },
+            "avatarImage": {
+              "type": "image",
+              "label": "Foto de perfil",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png",
+              "editable": true,
+              "cropWidth": 150,
+              "cropHeight": 150,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png",
+              "cropData": null,
+              "cropDataMobile": null
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "3b576a66-c9fb-48c8-8e2c-4826553db6b8",
+          "type": "Anuncio",
+          "content": "<div style=\"background:#fef9c3; border:2px dashed #ca8a04; border-radius:8px; display:flex; align-items:center; justify-content:center; width:100%; height:250px; max-width:300px; margin:0 auto;\"><div style=\"text-align:center;\"><p style=\"font-size:11px; color:#92400e; font-weight:600; font-family:Arial,sans-serif;\">📢 AD — Foros</p><p style=\"font-size:10px; color:#a16207; font-family:Arial,sans-serif;\">300×250</p></div></div>",
+          "properties": {
+            "adConfig": {
+              "type": "adConfig",
+              "label": "Configuración del anuncio",
+              "value": {
+                "target": "Foros",
+                "adName": "App  iOS Deportes Random",
+                "adType": "ad_medium_rectangle",
+                "codes": {
+                  "web": "/7198/New_Milenio/Deportes/General/Portada/Random",
+                  "ipad": "/7198/Milenio_iPad_App/Deportes/General/Portada/Random",
+                  "android": "/7198/Milenio_Android_App/Deportes/General/Portada/Random",
+                  "Iphone": "/7198/Milenio_iPhone_App/Deportes/General/Portada/Random",
+                  "Tableta Android": "/7198/Milenio_Tablet_Android_A/Deportes/General/Portada/Random"
+                },
+                "network": "custom",
+                "sizeLabel": "Medium Rectangle (300×250)",
+                "width": 300,
+                "height": 250,
+                "customWidth": "",
+                "customHeight": "",
+                "colspan": 1
+              }
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "a446c08c-9de5-4749-bd29-008375d8f190",
+          "type": "Banner con Imagen",
+          "content": "<div style=\"position:relative; border-radius:0.5rem; overflow:hidden; height:16rem; background-image: url('https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/clima-miercoles-julio-pronostico-nelson.jpeg'); background-size: cover; background-position: center;\"><div style=\"position:absolute; inset:0; background:rgba(0,0,0,0.3);\"></div><div style=\"position:absolute; top:1rem; left:1rem; right:1rem;\"><h2 style=\"font-size:1.5rem; font-weight:700; color:white;\">Lluvias fuertes</h2><p style=\"font-size:0.75rem; color:white; margin-top:0.5rem; font-family: Arial, sans-serif;\">Autor: El wey del clima</p><p style=\"font-size:0.75rem; color:white; font-family: Arial, sans-serif;\">Sección: Clima</p></div></div>",
+          "properties": {
+            "title": {
+              "type": "text",
+              "label": "Título",
+              "value": "Lluvias fuertes",
+              "editable": true
+            },
+            "backgroundImage": {
+              "type": "image",
+              "label": "Imagen de fondo",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/clima-miercoles-julio-pronostico-nelson.jpeg",
+              "editable": true,
+              "cropWidth": 800,
+              "cropHeight": 400,
+              "cropWidthMobile": 400,
+              "cropHeightMobile": 600,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/clima-miercoles-julio-pronostico-nelson.jpeg",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/clima-miercoles-julio-pronostico-nelson.jpeg",
+              "cropData": null,
+              "cropDataMobile": null
+            },
+            "section": {
+              "type": "text",
+              "label": "Sección",
+              "value": "Clima",
+              "editable": true
+            },
+            "author": {
+              "type": "text",
+              "label": "Autor",
+              "value": "El wey del clima",
+              "editable": true
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "7d20e76d-60ba-461f-94f6-4f85e7109675",
+          "type": "Anuncio",
+          "content": "<div style=\"background:#fef9c3; border:2px dashed #ca8a04; border-radius:8px; display:flex; align-items:center; justify-content:center; width:100%; height:90px; max-width:728px; margin:0 auto;\"><div style=\"text-align:center;\"><p style=\"font-size:11px; color:#92400e; font-weight:600; font-family:Arial,sans-serif;\">📢 AD — /23455653/rerer/est</p><p style=\"font-size:10px; color:#a16207; font-family:Arial,sans-serif;\">728×90</p></div></div>",
+          "properties": {
+            "adConfig": {
+              "type": "adConfig",
+              "label": "Configuración del anuncio",
+              "value": {
+                "target": "/23455653/rerer/est",
+                "adCode": "",
+                "network": "custom",
+                "sizeLabel": "Leaderboard (728×90)",
+                "width": 728,
+                "height": 90,
+                "customWidth": "",
+                "customHeight": ""
+              }
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "84562a2a-bfb1-4039-8706-aa009895930c",
+          "type": "Imagen",
+          "content": "<div class=\"bg-gray-200 rounded-lg p-8 text-center\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg\" alt=\"Imagen\" class=\"w-full rounded\" /></div>",
+          "properties": {
+            "src": {
+              "type": "image",
+              "label": "Imagen",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg",
+              "editable": true,
+              "cropWidth": 800,
+              "cropHeight": 400,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg",
+              "cropData": null,
+              "cropDataMobile": null
+            },
+            "alt": {
+              "type": "text",
+              "label": "Texto alternativo",
+              "value": "Imagen",
+              "editable": true
+            },
+            "section": {
+              "type": "text",
+              "label": "Sección",
+              "value": "",
+              "editable": true
+            },
+            "author": {
+              "type": "text",
+              "label": "Autor",
+              "value": "",
+              "editable": true
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "0b4a8072-4824-4552-b4ee-db3dc44d4186",
+          "type": "Listado",
+          "content": "<div class=\"bg-white rounded-lg p-4\"><h3 class=\"text-lg font-bold mb-3\">Título del Listado</h3><ul class=\"space-y-2 \"><li class=\"flex items-start gap-2\"><span class=\"text-blue-600 mt-1\">•</span><span class=\"text-gray-700\">Prueba Superman</span></li><li class=\"flex items-start gap-2\"><span class=\"text-blue-600 mt-1\">•</span><span class=\"text-gray-700\">El reflector por encima de la reflexión</span></li></ul></div>",
+          "properties": {
+            "title": {
+              "type": "text",
+              "label": "Título",
+              "value": "Título del Listado",
+              "editable": true
+            },
+            "listType": {
+              "type": "text",
+              "label": "Tipo de lista (ul/ol)",
+              "value": "ul",
+              "editable": true
+            },
+            "items": {
+              "type": "list",
+              "label": "Items del listado",
+              "value": [
+                {
+                  "id": 611966,
+                  "text": "Prueba Superman",
+                  "image": "https://stage-cdn-r.milenio.com/uploads/media/2022/04/19/perro-sueno.png",
+                  "author": "",
+                  "section": 2
+                },
+                {
+                  "id": 611965,
+                  "text": "El reflector por encima de la reflexión",
+                  "image": "https://stage-cdn-r.milenio.com/uploads/media/2019/07/17/katy-graciela-laura-y-melissa.jpg",
+                  "author": "",
+                  "section": ""
+                }
+              ]
+            },
+            "listConfig": {
+              "type": "object",
+              "value": {
+                "contentType": "all",
+                "paginationType": "sin-paginador",
+                "itemsPerPage": 2,
+                "isAutomatic": true,
+                "autoItems": [
+                  {
+                    "id": 611966,
+                    "text": "Prueba Superman",
+                    "image": "https://stage-cdn-r.milenio.com/uploads/media/2022/04/19/perro-sueno.png",
+                    "author": "",
+                    "section": 2
+                  },
+                  {
+                    "id": 611965,
+                    "text": "El reflector por encima de la reflexión",
+                    "image": "https://stage-cdn-r.milenio.com/uploads/media/2019/07/17/katy-graciela-laura-y-melissa.jpg",
+                    "author": "",
+                    "section": ""
+                  }
+                ]
+              }
+            }
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "5b7369fb-7316-4d0d-9bf7-2c3cf69f528a",
+      "type": "Contenedor",
+      "content": "",
+      "children": [
+        {
+          "id": "a93c7cab-e103-43f8-a1c7-c876ebfb1362",
+          "type": "Anuncio",
+          "content": "<div style=\"background:#fef9c3; border:2px dashed #ca8a04; border-radius:8px; display:flex; align-items:center; justify-content:center; width:100%; height:250px; max-width:970px; margin:0 auto;\"><div style=\"text-align:center;\"><p style=\"font-size:11px; color:#92400e; font-weight:600; font-family:Arial,sans-serif;\">📢 AD — /112431/home/home</p><p style=\"font-size:10px; color:#a16207; font-family:Arial,sans-serif;\">970×250</p></div></div>",
+          "properties": {
+            "adConfig": {
+              "type": "adConfig",
+              "label": "Configuración del anuncio",
+              "value": {
+                "target": "/112431/home/home",
+                "adCode": "",
+                "network": "custom",
+                "sizeLabel": "Billboard (970×250)",
+                "width": 970,
+                "height": 250,
+                "customWidth": "",
+                "customHeight": "",
+                "colspan": 3
+              }
+            }
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "eec3634d-a27f-4716-8962-7b039e8f28cc",
+      "type": "Contenedor",
+      "content": "",
+      "children": [
+        {
+          "id": "8994c997-a918-4b6f-883f-c94a4857f28f",
+          "type": "Tarjeta de Perfil",
+          "content": "<div class=\"relative bg-white rounded-lg shadow-lg overflow-hidden max-w-xs mx-auto\"><div class=\"h-32 bg-cover bg-center\" style=\"background-image: url('https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/destituyen-titular-instituto-deporte-chiapas.jpeg')\"></div><div class=\"absolute top-20 left-1/2 transform -translate-x-1/2\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png\" alt=\"Nombre\" class=\"w-20 h-20 rounded-full border-4 border-white object-cover\" /></div><div class=\"pt-12 pb-6 px-6 text-center\"><h3 class=\"text-xl font-bold text-gray-800 mb-1\">Nombre</h3><p class=\"text-gray-600 text-sm\">Descripción del perfil</p></div></div>",
+          "properties": {
+            "name": {
+              "type": "text",
+              "label": "Nombre",
+              "value": "Nombre",
+              "editable": true
+            },
+            "description": {
+              "type": "textarea",
+              "label": "Descripción",
+              "value": "Descripción del perfil",
+              "editable": true
+            },
+            "section": {
+              "type": "text",
+              "label": "Sección",
+              "value": "",
+              "editable": true
+            },
+            "author": {
+              "type": "text",
+              "label": "Autor",
+              "value": "",
+              "editable": true
+            },
+            "sponsor1": {
+              "type": "text",
+              "label": "Sponsor",
+              "value": "",
+              "editable": true
+            },
+            "backgroundImage": {
+              "type": "image",
+              "label": "Imagen de fondo",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/destituyen-titular-instituto-deporte-chiapas.jpeg",
+              "editable": true,
+              "cropWidth": 400,
+              "cropHeight": 200,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/destituyen-titular-instituto-deporte-chiapas.jpeg",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/destituyen-titular-instituto-deporte-chiapas.jpeg",
+              "cropData": null,
+              "cropDataMobile": null
+            },
+            "avatarImage": {
+              "type": "image",
+              "label": "Foto de perfil",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png",
+              "editable": true,
+              "cropWidth": 150,
+              "cropHeight": 150,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/autor-gerardo-aguado.png",
+              "cropData": null,
+              "cropDataMobile": null
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "9d2f8ad6-37de-4600-a96c-f78b7fda37b7",
+          "type": "Imagen",
+          "content": "<div class=\"bg-gray-200 rounded-lg p-8 text-center\"><img src=\"https://stage-cdn-r.milenio.com/uploads/media/2022/06/16/pgl-prueba-4.jpg\" alt=\"Imagen\" class=\"w-full rounded\" /><p class=\"text-xs text-gray-600\" style=\"font-family: Arial, sans-serif;\">Sección: 146</p></div>",
+          "properties": {
+            "src": {
+              "type": "image",
+              "label": "Imagen",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2022/06/16/pgl-prueba-4.jpg",
+              "editable": true,
+              "cropWidth": 800,
+              "cropHeight": 400,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/pena-nieto.jpg",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/09/pena-nieto.jpg",
+              "cropData": null,
+              "cropDataMobile": null
+            },
+            "alt": {
+              "type": "text",
+              "label": "Texto alternativo",
+              "value": "Imagen",
+              "editable": true
+            },
+            "section": {
+              "type": "text",
+              "label": "Sección",
+              "value": 146,
+              "editable": true
+            },
+            "author": {
+              "type": "text",
+              "label": "Autor",
+              "value": "",
+              "editable": true
+            }
+          },
+          "children": []
+        },
+        {
+          "id": "ffca4178-dfe1-43da-8618-d0cbf45c67f6",
+          "type": "Banner con Imagen",
+          "content": "<div style=\"position:relative; border-radius:0.5rem; overflow:hidden; height:16rem; background-image: url('https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg'); background-size: cover; background-position: center;\"><div style=\"position:absolute; inset:0; background:rgba(0,0,0,0.3);\"></div><div style=\"position:absolute; top:1rem; left:1rem; right:1rem;\"><h2 style=\"font-size:1.5rem; font-weight:700; color:white;\">Cosas de la vida</h2></div></div>",
+          "properties": {
+            "title": {
+              "type": "text",
+              "label": "Título",
+              "value": "Cosas de la vida",
+              "editable": true
+            },
+            "backgroundImage": {
+              "type": "image",
+              "label": "Imagen de fondo",
+              "value": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg",
+              "editable": true,
+              "cropWidth": 800,
+              "cropHeight": 400,
+              "cropWidthMobile": 400,
+              "cropHeightMobile": 600,
+              "originalUrl": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg",
+              "valueMobile": "https://stage-cdn-r.milenio.com/uploads/media/2025/07/08/heroe-inesperado-perro-chihuahua-vida.jpeg",
+              "cropData": null,
+              "cropDataMobile": null
+            },
+            "section": {
+              "type": "text",
+              "label": "Sección",
+              "value": "",
+              "editable": true
+            },
+            "author": {
+              "type": "text",
+              "label": "Autor",
+              "value": "",
+              "editable": true
+            }
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "skyscrapers": {
+    "left": {
+      "target": "Espectaculos",
+      "adName": "/Home_Page/Portada/Takeover",
+      "adType": "ad_takeover",
+      "codes": {
+        "web": "/7198/New_Milenio/Home_Page/Portada/Takeover",
+        "ipad": "/7198/Milenio_iPad_App/Home_Page/Portada/Takeover",
+        "android": "/7198/Milenio_Android_App/Home_Page/Portada/Takeover",
+        "Iphone": "/7198/Milenio_iPhone_App/Home_Page/Portada/Takeover",
+        "Tableta Android": "/7198/Milenio_Tablet_Android_A/Home_Page/Portada/Takeover"
+      },
+      "network": "custom",
+      "sizeLabel": "Skyscraper (120×600)",
+      "width": 120,
+      "height": 600,
+      "customWidth": "",
+      "customHeight": "",
+      "colspan": 1
+    },
+    "right": {
+      "target": "Deportes",
+      "adName": "App Android Negocios Random",
+      "adType": "ad_medium_rectangle",
+      "codes": {
+        "web": "/7198/New_Milenio/Negocios/General/Portada/Random",
+        "ipad": "/7198/Milenio_iPad_App/Negocios/General/Portada/Random",
+        "android": "/7198/Milenio_Android_App/Negocios/General/Portada/Random",
+        "Iphone": "/7198/Milenio_iPhone_App/Negocios/General/Portada/Random",
+        "Tableta Android": "/7198/Milenio_Tablet_Android_A/Negocios/General/Portada/Random"
+      },
+      "network": "custom",
+      "sizeLabel": "Wide Skyscraper (160×600)",
+      "width": 160,
+      "height": 600,
+      "customWidth": "",
+      "customHeight": "",
+      "colspan": 1
+    }
+  },
+  "createdAt": "2026-03-12T15:18:49.657Z",
+  "updatedAt": "2026-03-12T15:18:49.657Z"
+}
